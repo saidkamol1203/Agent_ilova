@@ -5,16 +5,22 @@
     font-family: "Segoe UI";
 }
 body{
+    width: 100vw;
+    height: 100vh;
     background: #eef3ee;
     display: flex;
     justify-content: center;
-    align-items: flex-start;
+    align-items: center;
     padding: 40px 20px;
 }
 
 .container{
-    width: 100%;
+    width: 100vw;
     max-width: 1000px;
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    
     background: #fff;
     border: 2px solid #c7d3e0;
     border-radius: 18px;
@@ -35,21 +41,23 @@ body{
     font-size: 14px;
 }
 .product-space{
-    display: flex;
+    /* display: flex; */
+
     gap: 14px;
-    margin-bottom: 16px;
+    margin-bottom: 20px;
 }
 .product-space select,
 .product-space input{
-    flex: 1;
+   
     height: 44px;
     border: 1.6px solid #c7d3e0;
     border-radius: 10px;
     padding: 0 14px;
     font-size: 14px;
 }
-.add-product{
-    width: 46px;
+.add-product,
+.remove-btn{
+    width: 44px;
     height: 44px;
     border: 1.6px solid #c7d3e0;
     border-radius: 10px;
